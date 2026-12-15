@@ -125,14 +125,3 @@ Rotary-Encoder-Based-Digital-Counter/
 - Add adjustable counting limits.
 - Improve encoder signal handling for smoother operation.
 
-## 👩‍💻 Author
-
-**Prajakta**
-
-Electronics and Telecommunication Engineering
-
-GitHub: [Prajakta2112](https://github.com/Prajakta2112)
-
----
-
-⭐ If you find this project useful, consider giving the repository a star!
